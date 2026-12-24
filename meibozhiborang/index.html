@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美播直播官网_美播直播电脑版_美播直播下载安装</title>
+<meta name="description" content="美播直播官网为内容创作者与商家提供高清直播推流、多平台同步开播、美颜滤镜与互动玩法，支持电脑版下载安装与开播教程，助你轻松开启专业直播。">
+<meta name="keywords" content="美播直播官网,美播直播,美播直播电脑版,美播直播下载安装,直播推流软件">
+<meta property="og:title" content="美播直播官网_美播直播电脑版_美播直播下载安装">
+<meta property="og:description" content="高清推流、多平台同步开播、智能美颜与互动玩法，美播直播官网为你提供专业直播软件与开播指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23155e59'/%3E%3Cpath d='M22 20h20a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4zm6 6v12l10-6-10-6z' fill='%23ffe3a3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "美播直播",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows, macOS, Android, iOS",
+  "description": "美播直播是一款面向内容创作者与商家的高清直播推流软件，支持多平台同步开播、智能美颜、场景切换与互动玩法。",
+  "url": "https://www.meibolive.example/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美播直播官网"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "12648"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#155e59;
+  --brand-deep:#0e403c;
+  --brand-light:#1f8b83;
+  --accent:#d9822b;
+  --accent-soft:#ffe3a3;
+  --ink:#1c2226;
+  --ink-soft:#4a5a60;
+  --line:#d9e3e2;
+  --surface:#ffffff;
+  --surface-2:#f2f7f6;
+  --surface-3:#e6f0ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,64,60,.10);
+  --shadow-sm:0 4px 14px rgba(14,64,60,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:999;}
+.skip-link:focus{left:.6rem;top:.6rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.2rem;color:var(--brand-deep);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand-deep));
+  display:grid;place-items:center;color:var(--accent-soft);font-size:.95rem;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--surface);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;text-decoration:none;
+}
+.nav-links a:hover,a.nav-links a:focus{background:var(--surface-3);color:var(--brand-deep);}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;
+  box-shadow:var(--shadow-sm);
+}
+.nav-cta:hover{background:var(--brand-deep)!important;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0e403c 0%,#155e59 52%,#1f8b83 100%);
+  color:#eaf5f4;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,7vw,5.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,227,163,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;position:relative;z-index:1;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent-soft);background:rgba(255,255,255,.12);
+  padding:.32rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#cfe6e4;font-size:1.05rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#2a1a05;box-shadow:0 8px 20px rgba(217,130,43,.35);}
+.btn-primary:hover{background:#e89440;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.btn-outline{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-outline:hover{border-color:var(--brand-light);box-shadow:var(--shadow-sm);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2rem;}
+.hero-stats div{min-width:92px;}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:#a9cdca;}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 26px 60px rgba(0,0,0,.32);
+  background:#0b2e2b;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(8,38,36,.72);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.2);border-radius:13px;
+  padding:.7rem .9rem;display:flex;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:#d6ecea;
+}
+.hero-badge b{color:var(--accent-soft);font-size:.95rem;}
+
+/* Sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-alt{background:var(--surface-2);}
+.sec-head{max-width:62ch;margin-bottom:2rem;}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-light);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{margin-bottom:0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8d5;}
+.card h3{color:var(--brand-deep);}
+.card p:last-child{margin-bottom:0;}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--surface-3);color:var(--brand);font-weight:800;font-size:1.15rem;margin-bottom:.9rem;
+}
+
+/* Features image-list */
+.feature-split{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;
+}
+.feature-item{
+  display:flex;gap:1.1rem;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);transition:box-shadow .2s,transform .2s;
+}
+.feature-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature-item img{
+  width:112px;flex:none;border-radius:12px;aspect-ratio:1/1;object-fit:cover;
+  background:var(--surface-3);
+}
+.feature-item h3{font-size:1.05rem;margin-bottom:.35rem;color:var(--brand-deep);}
+.feature-item p{font-size:.93rem;margin-bottom:0;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.scene-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.scene-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.scene-body{padding:1.2rem 1.3rem 1.35rem;}
+.scene-body h3{font-size:1.08rem;color:var(--brand-deep);}
+.scene-body p{font-size:.93rem;margin-bottom:0;}
+.scene-meta{
+  display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem;
+}
+.pill{
+  font-size:.76rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  background:var(--surface-3);color:var(--brand-deep);
+}
+.is-hidden{display:none!important;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-15px;left:1.3rem;
+  width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin-top:.9rem;font-size:1.02rem;color:var(--brand-deep);}
+.step p{font-size:.92rem;margin-bottom:0;}
+
+/* Version table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem;}
+caption{text-align:left;padding:1rem 1.3rem .4rem;font-weight:700;color:var(--brand-deep);}
+th,td{padding:.85rem 1.3rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--surface-2);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:var(--surface-2);}
+tbody tr:last-child td{border-bottom:none;}
+td strong{color:var(--brand-deep);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px;}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:13px;
+  padding:.2rem 1.2rem;box-shadow:var(--shadow-sm);transition:border-color .2s;
+}
+details[open]{border-color:#bfd8d5;}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);
+  padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand-light);font-size:1.3rem;font-weight:400;transition:transform .2s;}
+details[open] summary::after{content:"−";}
+details p{padding-bottom:1rem;margin:0;font-size:.95rem;}
+
+/* Community / voice */
+.voice{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.quote{
+  background:var(--surface);border-left:4px solid var(--accent);border-radius:12px;
+  padding:1.3rem;box-shadow:var(--shadow-sm);
+}
+.quote p{font-size:.95rem;font-style:normal;color:var(--ink);}
+.quote footer{font-size:.85rem;color:var(--ink-soft);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand-light));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.3rem;}
+.cta-band p{color:#cfe6e4;margin-bottom:0;max-width:52ch;}
+.cta-band .btn-primary{background:var(--accent-soft);color:#3a2405;}
+.cta-band .btn-primary:hover{background:#ffd27a;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);}
+
+/* Footer */
+.site-footer{background:#0b2e2b;color:#a9cdca;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#8fb8b5;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b8d6d3;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#7fa7a4;
+}
+.footer-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#cfe6e4;
+  padding:.42rem .9rem;border-radius:9px;font-size:.84rem;cursor:pointer;font-weight:600;
+  transition:background .2s,border-color .2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);}
+.mini-btn.liked{background:var(--accent);color:#2a1a05;border-color:var(--accent);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);
+  background:var(--brand-deep);color:#fff;padding:.8rem 1.4rem;border-radius:12px;
+  font-size:.92rem;box-shadow:var(--shadow);z-index:200;opacity:0;
+  transition:transform .3s,opacity .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .voice{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.75rem .9rem;}
+  .site-header{position:relative;}
+  .feature-split{grid-template-columns:1fr;}
+  .feature-item img{width:88px;}
+  .cta-band{flex-direction:column;align-items:flex-start;text-align:left;}
+}
+@media (max-width:560px){
+  .grid-3,.grid-4,.steps,.footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+  .feature-item{flex-direction:column;}
+  .feature-item img{width:100%;aspect-ratio:16/9;}
+  .wrap{width:min(100% - 1.6rem,var(--maxw));}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="美播直播官网首页">
+      <span class="logo-mark" aria-hidden="true">播</span>
+      <span>美播直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#scenes">直播场景</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#guide">开播指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#download">免费下载</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">专业 · 稳定 · 好上手</span>
+        <h1>美播直播，让每一场直播都值得被看见</h1>
+        <p>美播直播官网提供一站式直播推流软件：高清画质、多平台同步开播、智能美颜与丰富互动组件。无论你是带货商家、才艺主播还是知识分享者，都能在几分钟内搭出属于自己的专业直播间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">立即下载美播直播</a>
+          <a class="btn btn-ghost" href="#guide">查看开播教程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1080P</b><span>高清推送画质</span></div>
+          <div><b>6 路</b><span>多平台同步开播</span></div>
+          <div><b>20+</b><span>互动与特效组件</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1000&q=80" width="1000" height="750" alt="美播直播电脑端直播间界面，主播使用补光灯与摄像机进行高清直播" loading="eager">
+        <div class="hero-badge">
+          <span>当前推流状态 · 稳定</span>
+          <b>美播直播电脑版</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Core Features</span>
+        <h2>美播直播核心功能：把复杂流程交给软件</h2>
+        <p>从画面采集、色彩校正到弹幕互动，美播直播把专业直播间的必备能力集中在一个界面里，降低设备门槛，也降低学习成本。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">画</div>
+          <h3>高清推流与自适应码率</h3>
+          <p>美播直播支持 720P 至 1080P 多档输出，网络波动时自动调整码率，减少卡顿与花屏，保障观众端观看体验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">同</div>
+          <h3>多平台同步开播</h3>
+          <p>一次设置即可把同一路画面分发到多个平台，点赞与弹幕集中呈现，告别反复切换窗口与重复填写推流地址。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">颜</div>
+          <h3>智能美颜与肤色还原</h3>
+          <p>内置多档磨皮、瘦脸与白平衡预设，避免过度美颜造成的塑料感，让主播在镜头前保持自然状态。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">景</div>
+          <h3>多场景与图层管理</h3>
+          <p>商品、字幕、贴片、摄像头画面可分层叠加，点击即可切换整场直播画面，适合带货讲解与课程演示。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">声</div>
+          <h3>音频处理与降噪</h3>
+          <p>美播直播提供人声增益、环境降噪与背景音乐混音，键盘声、风扇声等杂音可被有效抑制，讲解更清晰。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">播</div>
+          <h3>互动组件与数据看板</h3>
+          <p>弹幕、礼物、在线人数与留存曲线实时展示，帮助主播判断节奏，及时调整话术与货品顺序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Use Cases</span>
+        <h2>美播直播适用场景：从带货到课程都能胜任</h2>
+        <p>不同直播内容对设备与画面的要求差异很大。美播直播官网根据常见需求整理了场景方案，点击下方标签可以快速筛选。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="直播场景筛选">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">全部场景</button>
+        <button class="chip" data-filter="shop" role="tab" aria-selected="false">电商带货</button>
+        <button class="chip" data-filter="edu" role="tab" aria-selected="false">知识课程</button>
+        <button class="chip" data-filter="show" role="tab" aria-selected="false">才艺娱乐</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">品牌发布</button>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card scene-card" data-cat="shop">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播电商带货场景，主播在桌面前展示商品并搭配补光灯" loading="lazy">
+          <div class="scene-body">
+            <h3>电商带货直播间</h3>
+            <p>商品特写图层搭配价格贴片，讲解与上架节奏同步。美播直播支持镜头一键切换，近景细节清晰呈现。</p>
+            <div class="scene-meta"><span class="pill">图层模板</span><span class="pill">商品贴片</span></div>
+          </div>
+        </article>
+        <article class="card scene-card" data-cat="edu">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播知识课程场景，讲师在电脑前进行线上教学直播" loading="lazy">
+          <div class="scene-body">
+            <h3>知识课程直播</h3>
+            <p>屏幕共享与摄像头画中画并行，板书、课件与讲师同屏。音频降噪确保每一句讲解都听得清楚。</p>
+            <div class="scene-meta"><span class="pill">屏幕共享</span><span class="pill">画中画</span></div>
+          </div>
+        </article>
+        <article class="card scene-card" data-cat="show">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播才艺娱乐场景，主播在麦克风前演唱并与弹幕互动" loading="lazy">
+          <div class="scene-body">
+            <h3>才艺娱乐直播</h3>
+            <p>麦克风混音与背景音乐分层控制，礼物特效触发即时动画，弹幕滚动区域自动避让人物主体。</p>
+            <div class="scene-meta"><span class="pill">混音</span><span class="pill">礼物特效</span></div>
+          </div>
+        </article>
+        <article class="card scene-card" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播品牌发布场景，会场舞台正在进行线上同步直播" loading="lazy">
+          <div class="scene-body">
+            <h3>品牌发布会直播</h3>
+            <p>多机位切换与导播台模式，支持片头片尾与角标植入，让线上观众获得与现场一致的正式观感。</p>
+            <div class="scene-meta"><span class="pill">多机位</span><span class="pill">导播台</span></div>
+          </div>
+        </article>
+        <article class="card scene-card" data-cat="shop">
+          <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播多平台分销场景，工作人员在电脑前查看直播数据看板" loading="lazy">
+          <div class="scene-body">
+            <h3>多平台分销助手</h3>
+            <p>美播直播电脑版可同时推送多路画面，配合数据看板对比各平台在线人数与转化，快速优化投放。</p>
+            <div class="scene-meta"><span class="pill">同步推流</span><span class="pill">数据看板</span></div>
+          </div>
+        </article>
+        <article class="card scene-card" data-cat="edu">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" width="700" height="438" alt="美播直播团队协作场景，两位运营人员在会议室讨论直播脚本与画面" loading="lazy">
+          <div class="scene-body">
+            <h3>企业内训与远程会议</h3>
+            <p>支持固定机位与本地录制，会后可回看关键内容。美播直播的稳定推流让跨地域培训不再卡壳。</p>
+            <div class="scene-meta"><span class="pill">本地录制</span><span class="pill">回放</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Download</span>
+        <h2>美播直播下载安装：三分钟完成开播准备</h2>
+        <p>美播直播官网提供 Windows、macOS 与移动端安装包，安装过程无需复杂配置。请根据设备选择对应版本，安装完成后用同一账号登录即可同步场景。</p>
+      </div>
+      <div class="feature-split">
+        <div class="feature-item">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=300&q=80" width="300" height="300" alt="美播直播电脑版安装界面，笔记本电脑屏幕上显示下载进度" loading="lazy">
+          <div>
+            <h3>美播直播电脑版（Windows）</h3>
+            <p>面向带货与课程场景的主力版本，支持多平台推流、图层管理与数据看板，建议使用独立显卡以获得更稳定的编码表现。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=300&q=80" width="300" height="300" alt="美播直播 macOS 版本运行在苹果电脑上，画面为直播软件主界面" loading="lazy">
+          <div>
+            <h3>美播直播电脑版（macOS）</h3>
+            <p>适配 Apple 芯片与 Intel 机型，界面与 Windows 版保持一致，场景配置可跨设备同步，切换电脑也无需重新设置。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=300&q=80" width="300" height="300" alt="美播直播手机端应用，手持手机即可开启户外移动直播" loading="lazy">
+          <div>
+            <h3>美播直播手机版</h3>
+            <p>适合户外探店与即时分享，支持前置美颜、手势开播与流量网络自适应，随时随地把现场呈现给观众。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=300&q=80" width="300" height="300" alt="美播直播系统配置说明，桌面主机与显示设备展示最低配置要求" loading="lazy">
+          <div>
+            <h3>安装前配置建议</h3>
+            <p>建议处理器四核以上、内存 8GB 起、上行带宽不低于 10Mbps。使用有线网络进行长时间直播，可显著提升推流稳定性。</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.4rem;">美播直播各版本功能对照</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>美播直播版本与适用人群一览</caption>
+          <thead>
+            <tr><th>版本</th><th>支持平台</th><th>核心能力</th><th>推荐人群</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>免费版</strong></td><td>Windows / macOS</td><td>1080P 推流、基础美颜、单平台开播</td><td>新手主播、个人创作者</td></tr>
+            <tr><td><strong>专业版</strong></td><td>Windows / macOS</td><td>多平台同步、图层模板、本地录制</td><td>带货商家、课程讲师</td></tr>
+            <tr><td><strong>团队版</strong></td><td>全平台</td><td>多机位导播、数据看板、成员协作</td><td>直播机构与企业运营</td></tr>
+            <tr><td><strong>移动版</strong></td><td>Android / iOS</td><td>移动美颜、户外推流、手势开播</td><td>探店博主、现场记录</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Quick Start</span>
+        <h2>开播指南：四步搭好你的第一个直播间</h2>
+        <p>很多新主播担心设备复杂、参数难调。其实在美播直播里，绝大多数设置都有默认推荐值，照着下面的顺序走一遍就能开播。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>接入设备</h3>
+          <p>打开美播直播，在“来源”中添加摄像头、麦克风与屏幕，软件会自动识别设备并推荐分辨率。</p>
+        </article>
+        <article class="step">
+          <h3>布置场景</h3>
+          <p>选择一套场景模板，把商品图层、字幕条与角标拖到合适位置，美化环节可微调亮度与色温。</p>
+        </article>
+        <article class="step">
+          <h3>填写推流信息</h3>
+          <p>在平台列表中粘贴推流地址与串流密钥，美播直播会先做一次连通性检测，提示网络是否达标。</p>
+        </article>
+        <article class="step">
+          <h3>试播与正式开播</h3>
+          <p>先用测试模式检查画面与声音，确认无误后点击开播；直播中可在数据面板随时查看在线人数变化。</p>
+        </article>
+      </div>
+
+      <div class="voice" style="margin-top:2.4rem;">
+        <blockquote class="quote">
+          <p>“以前换平台要重新调一遍画面，现在美播直播里设置一次，几个平台同时开播，省下来的时间都用来准备话术了。”</p>
+          <footer>—— 服饰类目主播 林女士</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“课程直播最怕声音听不清，用了美播直播的降噪后，学生反馈明显好很多，课件共享也稳定。”</p>
+          <footer>—— 在线课程讲师 周老师</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“团队做发布会直播，多机位切换和片头片尾都能提前排好，现场执行压力小了不少。”</p>
+          <footer>—— 品牌运营负责人 陈先生</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>美播直播常见问题解答</h2>
+        <p>关于下载安装、网络要求和功能使用的高频疑问，集中整理在这里，帮助你更快进入直播状态。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>美播直播官网下载的安装包安全吗？</summary>
+          <p>官网提供的安装包均为官方版本，下载后可通过内置校验工具核对文件信息。建议始终从美播直播官网获取更新，避免使用来源不明的第三方安装包。</p>
+        </details>
+        <details>
+          <summary>美播直播对电脑配置有什么要求？</summary>
+          <p>推荐使用四核以上处理器、8GB 以上内存与独立显卡。若仅做简单带货或讲解，主流办公本也能运行；涉及多机位与高码率推流时，建议优先使用具备硬件编码能力的设备。</p>
+        </details>
+        <details>
+          <summary>直播过程中出现卡顿或掉帧怎么处理？</summary>
+          <p>可先检查上行带宽与路由器连接方式，尽量使用有线网络；其次在美播直播中开启自适应码率，适当降低输出分辨率，并关闭占用带宽的后台下载任务。</p>
+        </details>
+        <details>
+          <summary>美播直播支持同时推流到几个平台？</summary>
+          <p>专业版与团队版支持多平台同步开播，具体路数取决于订阅方案与设备性能。多路推流时会同步呈现各平台的互动信息，便于统一管理。</p>
+        </details>
+        <details>
+          <summary>使用美播直播需要另外购买声卡或采集卡吗？</summary>
+          <p>并非必需。大多数场景下，普通麦克风与摄像头即可满足需求。若需要多路外部信号输入或专业调音，再考虑增加采集卡与声卡设备。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>准备好开启你的美播直播了吗？</h2>
+          <p>下载美播直播电脑版，把话题、商品与画面一次准备到位。安装完成后登录即可沿用已有场景配置，开播不再从零开始。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0;">
+          <a class="btn btn-primary" href="#download">获取安装包</a>
+          <a class="btn btn-ghost" href="#features">了解功能详情</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>美播直播官网</h3>
+        <p>专注直播推流软件的研发与服务，为内容创作者与商家提供稳定、易用、可持续升级的直播工具。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#guide">开播指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">版本对照</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#scenes">直播案例</a></li>
+          <li><a href="#guide">用户反馈</a></li>
+          <li><a href="#download">更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美播直播官网 · 直播推流软件与服务</span>
+      <div class="footer-actions">
+        <button class="mini-btn" id="likeBtn" type="button" aria-live="polite">♡ 觉得有用 <span id="likeNum">128</span></button>
+        <button class="mini-btn" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#sceneGrid .scene-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-selected','true');
+      var f=chip.dataset.filter;
+      var visible=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.dataset.cat===f);
+        card.classList.toggle('is-hidden',!match);
+        if(match)visible++;
+      });
+      showToast('已筛选出 '+visible+' 个直播场景');
+    });
+  });
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeNum.textContent,10);
+    likeNum.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.innerHTML=(liked?'♥ 已点赞 ':'♡ 觉得有用 ')+'<span id="likeNum">'+likeNum.textContent+'</span>';
+    likeNum=document.getElementById('likeNum');
+    likeBtn.setAttribute('aria-live','polite');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
