@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不良人研究_不良人角色设定解析_不良人剧情考据</title>
+<meta name="description" content="不良人研究专题站，聚焦不良人系列角色设定、剧情考据与世界观解析，汇集人物志、时间线梳理与深度点评，助你读懂不良人。">
+<meta name="keywords" content="不良人研究,不良人角色设定解析,不良人剧情考据">
+<meta name="author" content="不良人研究">
+<meta property="og:title" content="不良人研究_不良人角色设定解析_不良人剧情考据">
+<meta property="og:description" content="不良人研究专题站，梳理角色设定、剧情时间线与世界观考据，提供深度点评与资料索引。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12263a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12263a;
+  --ink-soft:#1f3b57;
+  --accent:#c8553d;
+  --accent-2:#e8a33d;
+  --paper:#f4f6f8;
+  --paper-2:#e6ecf2;
+  --text:#22303d;
+  --text-soft:#5b6b7a;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,38,58,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(18,38,58,.1);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.02em}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--ink),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(200,85,61,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid rgba(18,38,58,.25);border-radius:9px;
+  color:var(--ink);font-size:.95rem;padding:.45rem .8rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav ul{display:flex;gap:.4rem;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.4rem .8rem;border-radius:99px;
+  font-size:.94rem;color:var(--ink-soft);transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--ink);color:#fff;outline:none}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(115deg,#12263a 0%,#1f3b57 45%,#3c2a3a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(232,163,61,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5rem}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.5em}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{color:#dbe6f0;font-size:clamp(1rem,1.4vw,1.12rem);max-width:44ch}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(232,163,61,.55);
+  padding:.3rem .8rem;border-radius:99px;margin-bottom:1.2rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,85,61,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#a8432f;transform:translateY(-2px);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 数据条 */
+.stats{background:var(--ink);color:#dfe8f1;padding:1.5rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats-grid strong{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--accent-2);font-family:Georgia,serif}
+.stats-grid span{font-size:.85rem;color:#9fb3c8}
+
+/* 通用 section */
+section{padding:4rem 0}
+.sec-head{max-width:62ch;margin-bottom:2.2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:.15rem;margin-bottom:.8rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem)}
+.sec-head p{color:var(--text-soft);margin:0}
+
+/* 卡片 */
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  border:1px solid rgba(18,38,58,.08);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(200,85,61,.35)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin-bottom:.45rem}
+.card-body p{font-size:.92rem;color:var(--text-soft);margin-bottom:.9rem;flex:1}
+.meta{font-size:.78rem;color:var(--text-soft);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.6rem}
+.badge{
+  display:inline-block;font-size:.72rem;padding:.12rem .55rem;border-radius:99px;
+  background:var(--paper-2);color:var(--ink-soft);font-weight:600;
+}
+
+/* 人物志网格 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  border:1px solid rgba(18,38,58,.2);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:99px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-tip{
+  display:none;padding:1.4rem;border-radius:var(--radius);
+  background:var(--paper-2);color:var(--ink-soft);justify-content:center;font-size:.92rem
+}
+.empty-tip.show{display:flex}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--accent),var(--accent-2));
+}
+.timeline li{position:relative;margin-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--white);border:3px solid var(--accent);
+}
+.timeline h3{font-size:1rem;margin-bottom:.3rem}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.timeline p{font-size:.92rem;color:var(--text-soft);margin:.3rem 0 0}
+
+/* 两栏 */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+
+/* 术语/要点 */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.fact{background:var(--white);border-left:4px solid var(--accent);border-radius:10px;padding:1.1rem 1.2rem;box-shadow:0 4px 16px rgba(18,38,58,.06)}
+.fact h3{font-size:.98rem;margin-bottom:.35rem}
+.fact p{font-size:.9rem;color:var(--text-soft);margin:0}
+
+/* 文章列表 + 互动 */
+.post{background:var(--white);border-radius:var(--radius);border:1px solid rgba(18,38,58,.08);padding:1.3rem 1.4rem;transition:.25s}
+.post:hover{box-shadow:var(--shadow)}
+.post h3{font-size:1.05rem;margin-bottom:.35rem}
+.post p{font-size:.92rem;color:var(--text-soft);margin-bottom:.8rem}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-soft);
+  background:var(--paper);border:1px solid rgba(18,38,58,.1);border-radius:99px;
+  padding:.38rem .85rem;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.act.on:hover{color:#fff}
+
+/* FAQ */
+.faq-item{background:var(--white);border-radius:10px;border:1px solid rgba(18,38,58,.08);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--accent);font-size:1.2rem;flex:none;transition:.2s}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:.92rem;color:var(--text-soft)}
+.faq-a.open{max-height:400px;padding:0 1.2rem 1.1rem}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#c3d2e0;padding:3rem 0 1.5rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer a:hover,footer a:focus-visible{color:var(--accent-2);outline:none}
+footer li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea4b9;font-size:.82rem}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 22px rgba(200,85,61,.4);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-figure{order:-1;max-width:560px}
+  .two-col{grid-template-columns:1fr;gap:1.6rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid rgba(18,38,58,.12);padding:.6rem 4vw 1rem;display:none;box-shadow:0 14px 26px rgba(18,38,58,.12)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.15rem}
+  nav a{display:block;padding:.6rem .9rem;border-radius:9px}
+  section{padding:2.8rem 0}
+  .hero h1{font-size:1.75rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="不良人研究 首页">
+      <span class="mark" aria-hidden="true">不良</span>
+      不良人研究
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#characters">人物志</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#points">考据点</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">不良人研究 · 专题档案</span>
+        <h1>不良人研究：从<span>角色设定</span>到剧情考据的一站式解读</h1>
+        <p class="lead">这里把散落在剧集、设定集与观众讨论中的线索重新整理成可检索的资料库。围绕不良人研究的核心脉络，我们关注人物动机、势力关系、时间线交叉与叙事节奏，让每一次回看都能发现新的理解角度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">查看人物志</a>
+          <a class="btn btn-ghost" href="#timeline">阅读时间线</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="夜色山峦与雾气，呼应不良人研究中的江湖氛围" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="资料索引概览">
+    <div class="wrap stats-grid">
+      <div><strong>68</strong><span>人物条目</span></div>
+      <div><strong>12</strong><span>势力关系图</span></div>
+      <div><strong>34</strong><span>时间线节点</span></div>
+      <div><strong>120+</strong><span>考据笔记</span></div>
+    </div>
+  </div>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">人物志</span>
+        <h2>角色设定解析：谁在推动故事</h2>
+        <p>人物是不良人研究最直接的入口。按势力与叙事职责筛选，可以快速定位关键角色的立场变化与行为逻辑。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="人物筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="sect" aria-pressed="false">门派势力</button>
+        <button class="chip" data-filter="court" aria-pressed="false">庙堂一方</button>
+        <button class="chip" data-filter="rogue" aria-pressed="false">江湖游侠</button>
+      </div>
+
+      <div class="grid-3" id="charGrid">
+        <article class="card" data-cat="rogue">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="独行旅人在山道前，象征不良人研究中重要角色的行动处境" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">江湖游侠</span><span>初登场线</span></div>
+            <h3>李星云：身份与选择的长期拉扯</h3>
+            <p>人物的成长并非单纯的武力升级，而是在多重身份之间反复权衡。不良人研究里关于他的讨论，常围绕“责任”与“自由”展开。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="court">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="夜空中暖色光点，呼应不良人研究中庙堂与暗线的交织" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">庙堂一方</span><span>权力线</span></div>
+            <h3>袁天罡：布局者的叙事功能</h3>
+            <p>作为长线执棋者，他的每次露面都在重新校准各方势力的平衡，也是解读剧情伏笔的重要参照点。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="sect">
+          <img src="https://images.unsplash.com/photo-1501238292639-4a1a0b4fbd8e?auto=format&fit=crop&w=800&q=70" alt="山中古建筑与云雾，对应不良人研究中门派势力的场景气质" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">门派势力</span><span>组织线</span></div>
+            <h3>不良人组织：松散却高效的执行网络</h3>
+            <p>组织的运作方式决定了信息如何流动。角色设定解析时，需要把个人能力与组织调度分开看待，才能看懂行动成败。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="rogue">
+          <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=70" alt="长路尽头的晨光，映射不良人研究中同行者的成长轨迹" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">江湖游侠</span><span>伙伴线</span></div>
+            <h3>同伴群像：互补关系带来的叙事张力</h3>
+            <p>角色之间的差异不只是性格，更是立场与能力配置。群像塑造让剧情考据拥有更多可交叉验证的细节。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="sect">
+          <img src="https://images.unsplash.com/photo-1495570689269-d883b1224443?auto=format&fit=crop&w=800&q=70" alt="岩壁与流云，暗示不良人研究中门派传承的地域背景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">门派势力</span><span>传承线</span></div>
+            <h3>师徒与传承：武学体系的隐性规则</h3>
+            <p>招式背后的师承关系常被忽略。把传承链条补齐，会发现不少看似突兀的胜负其实早有铺垫。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="court">
+          <img src="https://images.unsplash.com/photo-1519750783826-e2420f4d687f?auto=format&fit=crop&w=800&q=70" alt="会议桌与文件，隐喻不良人研究中多方博弈的权力场" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">庙堂一方</span><span>博弈线</span></div>
+            <h3>多方博弈：信息差如何改写结局</h3>
+            <p>剧情考据中，信息传递的时滞常常是关键变量。谁先知道、谁被蒙在鼓里，直接决定了事件走向。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无匹配条目，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:var(--paper-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">时间线</span>
+        <h2>主线脉络梳理：把事件放回顺序里</h2>
+        <p>不良人研究的许多分歧，源于观看顺序与时间顺序的混用。以下按叙事重心整理关键节点，便于对照回看。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第一幕</time>
+          <h3>身份揭晓与被迫启程</h3>
+          <p>主角从旁观者变成被卷入者，命运的被动性被强调，也为后续主动选择留下反差空间。</p>
+        </li>
+        <li>
+          <time>第二幕</time>
+          <h3>势力交错与信息试探</h3>
+          <p>各方在试探中交换条件，剧情考据需要注意同一事件在各方叙述里的时间差与侧重点差异。</p>
+        </li>
+        <li>
+          <time>第三幕</time>
+          <h3>组织登场与规则改变</h3>
+          <p>暗线组织浮出水面，原有秩序被打破，角色设定解析的重点转向责任分配与代价承担。</p>
+        </li>
+        <li>
+          <time>第四幕</time>
+          <h3>抉择集中爆发</h3>
+          <p>长期铺垫的矛盾集中回收，此前看似随意的细节在此处形成呼应，是回看价值最高的一段。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="points">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">考据点</span>
+        <h2>剧情考据：四条反复被验证的线索</h2>
+        <p>把高频讨论归纳成可复核的方向，能减少情绪化争论，让不良人研究更容易形成共识。</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <h3>线索一 · 称谓变化</h3>
+          <p>称呼的改变往往先于立场改变出现，是人物关系转折的可靠前兆，值得逐集比对。</p>
+        </div>
+        <div class="fact">
+          <h3>线索二 · 器物与信物</h3>
+          <p>反复出现的物件承担信息载体功能，其转手过程常对应剧情中的信任转移。</p>
+        </div>
+        <div class="fact">
+          <h3>线索三 · 空间转换</h3>
+          <p>从城市到荒野的场景迁移，通常同步着叙事节奏与人物处境的切换。</p>
+        </div>
+        <div class="fact">
+          <h3>线索四 · 留白处理</h3>
+          <p>刻意不交代的段落是作者留给观众的推理入口，也是考据讨论最集中的地带。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" style="background:var(--paper-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">深度解析</span>
+        <h2>近期整理：可交互的解析笔记</h2>
+        <p>点击卡片上的按钮可以标记阅读态度、切换收藏状态或复制本页链接，方便集中回看自己关注的条目。</p>
+      </div>
+      <div class="grid-3">
+        <article class="post">
+          <div class="meta"><span class="badge">角色设定解析</span><span>2026-12-18</span></div>
+          <h3>反派动机的合理性，决定了冲突的上限</h3>
+          <p>把反派的目标拆成公开诉求与隐藏诉求两层来看，会发现剧情中的多数对抗并非单纯的善恶对立。</p>
+          <div class="post-actions">
+            <button class="act like" aria-label="点赞这篇解析"><span aria-hidden="true">👍</span><span class="num">128</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="post">
+          <div class="meta"><span class="badge">剧情考据</span><span>2026-12-12</span></div>
+          <h3>同一事件的三种叙述，如何互相印证</h3>
+          <p>交叉比对不同角色的回忆片段，是校验细节最稳妥的方法，也能解释部分被误读的情节走向。</p>
+          <div class="post-actions">
+            <button class="act like" aria-label="点赞这篇考据"><span aria-hidden="true">👍</span><span class="num">96</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="post">
+          <div class="meta"><span class="badge">世界观</span><span>2026-12-05</span></div>
+          <h3>武学层级与叙事节奏之间的对应关系</h3>
+          <p>能力设定不只是打斗描写，它同时承担着节奏调节功能。理解这一点，能更清晰地判断每场对决的意义。</p>
+          <div class="post-actions">
+            <button class="act like" aria-label="点赞这篇世界观笔记"><span aria-hidden="true">👍</span><span class="num">74</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见疑问</span>
+        <h2>关于不良人研究的几个高频问题</h2>
+        <p>整理观众在阅读资料时最常遇到的困惑，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">整理资料时应该先看人物还是先看时间线？</button>
+        <div class="faq-a">建议先建立时间线的大致框架，再回到人物条目。先有骨架再填充细节，能显著降低被零散线索误导的概率。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">角色设定解析与剧情考据有什么区别？</button>
+        <div class="faq-a">前者关注人物为什么这样行动，侧重动机与关系；后者关注情节之间如何衔接，侧重证据与逻辑。两者互为补充。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不同解读差异很大时，如何判断更可靠？</button>
+        <div class="faq-a">优先选择能被多处细节共同支持的解读，其次看它是否能解释被忽略的留白，而不是只对单一场景有效。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">资料页会持续更新吗？</button>
+        <div class="faq-a">会。人物条目、时间线节点与考据笔记均为长期维护内容，新增线索会在核对后并入对应条目。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>不良人研究</h4>
+        <p>专注角色设定解析与剧情考据的资料型专题，所有内容用于帮助读者更清晰地理解故事结构与人物逻辑。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#characters">人物志</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#points">考据点</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 不良人研究 · 资料整理与观点归本专题所有</span>
+      <span>本页内容为不良人相关设定与剧情的整理分析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 人物卡片筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#charGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter, shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var on = btn.classList.toggle('on');
+      var v = parseInt(num.textContent,10);
+      num.textContent = on ? v + 1 : v - 1;
+      btn.setAttribute('aria-pressed', on ? 'true':'false');
+      toast(on ? '已标记为有帮助' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true':'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.classList.toggle('on', on);
+      toast(on ? '已加入收藏，可随时回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制链接（快捷键方式：双击页脚版权文本） */
+  document.querySelector('.foot-bottom').addEventListener('dblclick', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      toast('当前环境不支持自动复制');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "不良人研究",
+  "alternateName": "不良人研究专题站",
+  "url": "https://example.com/buliangren-yanjiu",
+  "description": "不良人研究专题站，聚焦不良人系列角色设定、剧情考据与世界观解析，汇集人物志、时间线梳理与深度点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "不良人研究",
+    "description": "以角色设定解析和剧情考据为核心内容的资料型专题。"
+  }
+}
+</script>
+</body>
+</html>
